@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swiggy Campus Pod — Dharwad (Sattur Hostel Gate 2)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Authentic Swiggy Sticky Navbar (80px) -->
+  <header class="swiggy-nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="#" class="swiggy-logo" aria-label="Swiggy Home">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="#FC8019"/>
+            <path d="M20.2 8.5C14.7 8.5 11 12.2 11 17.3C11 23.6 18.6 31.1 19.6 32C19.9 32.3 20.5 32.3 20.8 32C21.8 31.1 29.4 23.6 29.4 17.3C29.4 12.2 25.7 8.5 20.2 8.5ZM23.8 18.6C23.8 20.7 22.1 22.1 19.9 22.1C18.1 22.1 16.7 21.1 16.3 19.6H18.8C19 20.1 19.4 20.4 20 20.4C20.8 20.4 21.3 19.9 21.3 19.1C21.3 18.3 20.8 17.9 19.5 17.5C17.6 16.9 16.6 15.9 16.6 14.3C16.6 12.4 18.1 11.1 20.1 11.1C21.9 11.1 23.3 12.1 23.6 13.5H21.1C20.9 13.1 20.5 12.8 20 12.8C19.3 12.8 18.9 13.2 18.9 13.8C18.9 14.5 19.4 14.9 20.7 15.3C22.8 15.9 23.8 16.9 23.8 18.6Z" fill="white"/>
+          </svg>
+        </a>
+        <button class="location-btn" id="location-btn">
+          <span class="loc-primary">Hostel Gate 2</span>
+          <span class="loc-secondary">Ittigatti Road, near Sattur Colony, Dharwad...</span>
+          <svg class="loc-chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+        </button>
+      </div>
+
+      <nav class="nav-right">
+        <button class="nav-item active" id="nav-pod-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <span>Campus Pod</span>
+          <span class="nav-new">NEW</span>
+        </button>
+        <button class="nav-item" id="open-ai-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          <span>AI Concierge</span>
+          <span class="nav-mcp">MCP</span>
+        </button>
+        <button class="nav-item" id="open-otp-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6"/></svg>
+          <span>Gate OTP</span>
+        </button>
+        <button class="nav-item" id="open-squad-btn">
+          <span class="cart-badge" id="nav-cart-count">1</span>
+          <span>Pod Cart</span>
+        </button>
+        <div class="nav-item user-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Ayush Ku...</span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Swiggy Container -->
+  <main class="page-container">
+    <!-- Section 1: "Ayush, what's on your mind?" -->
+    <section class="section-block">
+      <div class="section-header">
+        <h1>Ayush, what's on your mind?</h1>
+        <div class="carousel-arrows">
+          <button class="circle-arrow" id="cat-prev" aria-label="Scroll left">←</button>
+          <button class="circle-arrow" id="cat-next" aria-label="Scroll right">→</button>
+        </div>
+      </div>
+      <div class="mind-strip" id="mind-strip"></div>
+    </section>
+
+    <hr class="swiggy-divider" />
+
+    <!-- Campus Batch Drop Selector Strip (Clean, Low-Noise) -->
+    <section class="batch-strip">
+      <div class="batch-info">
+        <span class="student-verified-dot">● Student Rewards Verified</span>
+        <h2>Campus Batch Drop Slots</h2>
+        <p>Batching hostel orders to <strong>Hostel Gate 2</strong> cuts fees by up to 85% and skips campus gate bans.</p>
+      </div>
+      <div class="slot-pills" id="slot-pills">
+        <button class="slot-pill-btn active" data-slot="11:00 PM Late-Night" data-fee="5">
+          <span class="sp-time">11:00 PM Late-Night</span>
+          <span class="sp-meta"><strong class="sp-fee">₹5 Delivery</strong> • <span id="countdown-timer">18:24</span> left • 9/12 in Pod</span>
+        </button>
+        <button class="slot-pill-btn" data-slot="8:30 PM Dinner" data-fee="0">
+          <span class="sp-time">8:30 PM Dinner</span>
+          <span class="sp-meta"><strong class="sp-fee free">₹0 Delivery</strong> • Mess-Breaker Slot</span>
+        </button>
+        <button class="slot-pill-btn" data-slot="1:00 AM Night-Owl" data-fee="9">
+          <span class="sp-time">1:00 AM Night-Owl</span>
+          <span class="sp-meta"><strong class="sp-fee">₹9 Delivery</strong> • Instamart + Stalls</span>
+        </button>
+      </div>
+    </section>
+
+    <hr class="swiggy-divider" />
+
+    <!-- Section 2: Top Mess-Breaker & Campus Picks in Dharwad -->
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="grid-heading">Top restaurant &amp; campus picks in Dharwad</h2>
+          <p class="section-sub">Curated for ≤ ₹300 student budgets, high-protein mess alternatives &amp; late-night delivery</p>
+        </div>
+        <div class="filter-chips" id="filter-chips">
+          <button class="f-chip active" data-filter="all">All</button>
+          <button class="f-chip" data-filter="protein">High Protein</button>
+          <button class="f-chip" data-filter="under180">Under ₹180</button>
+          <button class="f-chip" data-filter="local">Campus Local Stalls</button>
+          <button class="f-chip" data-filter="instamart">Instamart 1 AM</button>
+        </div>
+      </div>
+
+      <div class="restaurant-grid" id="restaurant-grid"></div>
+    </section>
+  </main>
+
+  <!-- Slide-Over Drawer: Pod Cart (Solo or Squad UPI Split) -->
+  <div class="drawer-backdrop" id="squad-backdrop"></div>
+  <aside class="drawer" id="squad-drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-kicker">CAMPUS POD CART • HOSTEL GATE 2</div>
+        <h3 id="drawer-title">Your Solo Pod Order</h3>
+      </div>
+      <button class="icon-close" id="close-squad-btn" aria-label="Close">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="mode-switch" role="tablist">
+        <button class="mode-btn active" id="mode-solo-btn" data-mode="solo">Solo Order</button>
+        <button class="mode-btn" id="mode-squad-btn" data-mode="squad">Squad Split (UPI)</button>
+      </div>
+
+      <div id="squad-controls" style="display:none;">
+        <div class="device-bar">
+          <span class="device-label">📱 Active Device View:</span>
+          <div class="device-chips" id="device-chips"></div>
+        </div>
+        <div class="share-bar">
+          <span>Live Pod Link: <code>swiggy.com/pod/hg2-849</code></span>
+          <div style="display:flex; gap:6px;">
+            <button class="btn-outline-sm" id="copy-link-btn">Copy</button>
+            <button class="btn-outline-sm" id="sim-friends-btn">+ Demo 4 Friends</button>
+          </div>
+        </div>
+        <div class="add-friend-row">
+          <input type="text" id="new-friend-name" placeholder="Add friend by name (e.g. Rohan)" />
+          <button class="btn-outline-sm" id="add-friend-btn">+ Add Friend</button>
+        </div>
+      </div>
+
+      <div class="slot-banner" id="drawer-slot-banner">
+        <span>Selected Slot: <strong>11:00 PM Late-Night</strong></span>
+        <span class="fee-tag">₹5 Batch Fee</span>
+      </div>
+
+      <div class="squad-list" id="squad-list"></div>
+
+      <div class="bill-card" id="bill-card"></div>
+    </div>
+
+    <div class="drawer-foot">
+      <button class="btn-swiggy-full" id="place-pod-btn">
+        Pay &amp; Place Pod Order →
+      </button>
+    </div>
+  </aside>
+
+  <!-- Modal: AI Campus Concierge (Swiggy MCP) -->
+  <div class="modal-backdrop" id="ai-modal">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div>
+          <span class="mcp-badge">⚡ SWIGGY MCP LIVE</span>
+          <h3>AI Campus Cravings &amp; Budget Concierge</h3>
+        </div>
+        <button class="icon-close" id="close-ai-btn" aria-label="Close">✕</button>
+      </div>
+
+      <div class="prompt-presets">
+        <button class="preset-btn" data-prompt="squad_protein">4 friends, ₹700 max, high-protein non-veg + 1 veg, open 11 PM</button>
+        <button class="preset-btn" data-prompt="solo_budget">Solo under ₹160, high-protein dinner, no mess food</button>
+        <button class="preset-btn" data-prompt="instamart_late">1 AM snacks + boiled eggs + protein shake under ₹220</button>
+      </div>
+
+      <div class="ai-search-bar">
+        <input type="text" id="ai-prompt-input" value="4 friends, ₹700 max, high-protein non-veg + 1 veg, open 11 PM" />
+        <button class="btn-swiggy" id="run-ai-btn">Ask Swiggy MCP</button>
+      </div>
+
+      <div id="ai-output"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Gate OTP Pickup -->
+  <div class="modal-backdrop" id="otp-modal">
+    <div class="modal-sheet otp-sheet">
+      <div class="modal-head">
+        <div>
+          <span class="otp-badge">✓ POD LOCKED &amp; BATCHED</span>
+          <h3>Hostel Gate 2 — Drop Bay</h3>
+        </div>
+        <button class="icon-close" id="close-otp-btn" aria-label="Close">✕</button>
+      </div>
+      <p class="otp-desc">1 rider is carrying <strong>10 batched hostel orders</strong> in 1 trip — zero campus gate entry delay.</p>
+      <div class="otp-digits">
+        <div><span>THERMAL BAG</span><strong>#04</strong></div>
+        <div><span>PICKUP OTP</span><strong>4829</strong></div>
+      </div>
+      <div class="otp-timeline">
+        <div class="tl done">✓ All 4 Squad UPI shares settled automatically</div>
+        <div class="tl done">✓ Consolidated prep at Dharwad &amp; Sattur outlets</div>
+        <div class="tl active">● Arriving at Hostel Gate 2 at <strong id="otp-slot-time">11:00 PM</strong></div>
+      </div>
+      <div class="impact-strip">
+        <div><span>Solo Baseline</span><strong>₹180</strong></div>
+        <div><span>Squad AOV</span><strong class="green" id="otp-aov">₹614</strong></div>
+        <div><span>Delivery / Student</span><strong class="green" id="otp-fee">₹1.25</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Bottom-Right Swiggy MCP Trace Pill (Unobtrusive for Demo) -->
+  <div class="mcp-dock">
+    <div class="mcp-drawer" id="mcp-drawer">
+      <div class="mcp-drawer-head">
+        <span>Swiggy MCP Tool Trace (Live)</span>
+        <button class="icon-close dark" id="close-mcp-btn">✕</button>
+      </div>
+      <pre class="mcp-console" id="mcp-log"></pre>
+    </div>
+    <button class="mcp-fab" id="toggle-mcp-btn">
+      <span class="dot-live"></span> Swiggy MCP Trace <span id="mcp-count">(1)</span>
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
